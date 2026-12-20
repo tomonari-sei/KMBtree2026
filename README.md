@@ -1,4 +1,8 @@
-Estimate the number of trees in Komaba I campus.
+Note: This repository is only for students of the class "Mathematical Method I" in UTokyo.
+
+Title: Estimate the number of trees in Komaba I campus.
+
+Usage:
 
 1. Download the two R files "_main.R" and "komaba_campus.R".
 
@@ -7,5 +11,3 @@ Estimate the number of trees in Komaba I campus.
 3. Put the three files into a directory.
 
 4. Type source("_main.R") on the R Studio console.
-
-This repository will be private until the due date of the assignment (Dec 23, 2026).
