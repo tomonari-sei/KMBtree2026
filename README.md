@@ -1,6 +1,6 @@
 Note: This repository is only for students of the class "Mathematical Method I" in UTokyo.
 
-Title: Estimate the number of trees in Komaba I campus.
+Title: Estimate the total number of trees in the region surveyed by students.
 
 Usage:
 
