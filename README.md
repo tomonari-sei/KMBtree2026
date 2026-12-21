@@ -12,6 +12,4 @@ Usage:
 
 4. Type source("_main.R") on the R Studio console.
 
-Result:
-
-The median of five trials was 2023. See the last comments in "_main.R".
+Result: The median of five trials was 2023. See the last comments in "_main.R" for details. The result was obtained before the due date of the assignment.
