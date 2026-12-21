@@ -11,3 +11,7 @@ Usage:
 3. Put the three files into a directory.
 
 4. Type source("_main.R") on the R Studio console.
+
+Result:
+
+The median of five trials is 2023, where the Monte Carlo sample size is set to M = 1e6 and random seeds are 20261219, ..., 20261223.
