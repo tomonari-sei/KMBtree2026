@@ -14,4 +14,4 @@ Usage:
 
 Result:
 
-The median of five trials is 2023, where the Monte Carlo sample size is set to M = 1e6 and random seeds are 20261219, ..., 20261223.
+The median of five trials was 2023. See the last comments in "_main.R".
